@@ -1,1 +1,1 @@
-[[Boom]]
+[Boom Link](Boom)
